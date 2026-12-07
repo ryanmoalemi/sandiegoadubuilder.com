@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-06T14:24:15.884Z",
+  "generatedAt": "2026-12-07T14:26:50.029Z",
   "window": "2026-12",
   "items": [
     {
-      "title": "Auto-check could not parse California HCD updates this run",
-      "url": "https://www.hcd.ca.gov/building-standards/adu/handbook",
-      "source": "California HCD"
+      "title": "Review current San Diego City ADU and JADU rules",
+      "url": "https://www.sandiego.gov/development-services/news-programs/programs/companion-junior-units",
+      "source": "San Diego City Development Services"
+    },
+    {
+      "title": "Review San Diego City Regulatory Updates",
+      "url": "https://www.sandiego.gov/development-services/regulatory-updates",
+      "source": "San Diego City Development Services"
+    },
+    {
+      "title": "Review 2026 Land Development Code Update materials",
+      "url": "https://www.sandiego.gov/planning/work/land-development-code/updates-in-process",
+      "source": "San Diego City Planning"
     }
   ]
 }
